@@ -45,7 +45,7 @@ During development, I used AI tools as technical assistance for researching solu
 
 | Tool | How I Used It |
 |---|---|
-| ChatGPT | Technical discussions,understanding errors, and exploring implementation solutions |
+| ChatGPT | Technical discussions and understanding errors|
 | Visual Studio Code | Writing, editing, organizing, and debugging project code |
 
 ## 4. How I Used AI During Development
