@@ -79,7 +79,7 @@ function LandingPage()  {
 
         <section className="section contact" id="contact">
           <p className="eyebrow">GET IN TOUCH</p>
-          <h2>Let's Work Together</h2>
+          <h2>Lets Work Together</h2>
           <p>Contact our team for product enquiries and business discussions.</p>
           <a href="mailto:info@motobondindustries.com" className="primary-btn">
             Send an Enquiry

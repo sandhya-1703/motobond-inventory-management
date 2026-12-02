@@ -599,9 +599,12 @@ function handleEditVendor(vendor) {
   </div>
 </section>
 
-      <div className="inventory-section">
-        <button onClick={loadDashboard}>Refresh Dashboard</button>
-      </div>
+      <div className="dashboard-refresh">
+  <button onClick={loadDashboard} className="refresh-button">
+    <span className="refresh-icon">↻</span>
+    Refresh Dashboard
+  </button>
+</div>
     </div>
   );
 }
